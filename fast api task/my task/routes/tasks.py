@@ -1,6 +1,6 @@
 from fastapi import APIRouter,HTTPException
-from schemas import TaskCreate,TaskUpdate
-import models
+from schemas.schemas  import TaskCreate,TaskUpdate
+from service import models
 
 router=APIRouter(prefix="/tasks",tags=["Tasks"]) 
 
